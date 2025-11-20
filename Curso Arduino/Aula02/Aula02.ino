@@ -1,0 +1,14 @@
+
+void setup() {
+  //setup executa uma vez sempre que ligar o dispositivo, usado para configuração inicial definições de variaveis etc...
+  pinMode(13,OUTPUT);//OUTPUT PARA "SAIDA" - INPUT PARA "ENTRADA" parametro(porta,modo)
+  
+}
+
+void loop() {
+  //loop é onde ficará as ações do dispositivo após a configuração inicial onde ficara em loop
+  digitalWrite(13, HIGH); //HIGH=LIGADO(5v) - LOW=DESLIGADO(0v) parametro(porta, estado)
+  delay(2000); // faz uma pausa antes de continuar a execução (tempoDaPausaMs)
+  digitalWrite(13, LOW);
+  delay(2000);
+}
